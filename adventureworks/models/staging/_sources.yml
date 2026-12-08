@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: bronze
+    database: project-8d1befa8-787f-498f-a88 
+    schema: AdventureWorksDW2022
+    tables:
+      - name: FactResellerSales 
+      - name: DimProduct
+      - name: DimProductSubcategory
+      - name: DimProductCategory
+      - name: DimSalesTerritory
